@@ -1,0 +1,14 @@
+streamlit>=1.36
+python-dotenv>=1.0
+groq>=0.9
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+pdfplumber>=0.11
+pytesseract>=0.3.10
+pdf2image>=1.17
+openai-whisper>=20231117
+moviepy>=1.0.3
+trafilatura>=1.9
+beautifulsoup4>=4.12
+requests>=2.32
+numpy>=1.26
